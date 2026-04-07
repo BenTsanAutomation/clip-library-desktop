@@ -1,0 +1,1315 @@
+{
+  "libraries": [
+    {
+      "id": "lib-1774757232201",
+      "name": "Food",
+      "description": "",
+      "visibility": "private",
+      "createdAt": "2026-03-29T04:07:12.201Z",
+      "updatedAt": "2026-03-29T04:07:12.201Z"
+    },
+    {
+      "id": "lib-1774754156841",
+      "name": "AI",
+      "description": "",
+      "visibility": "private",
+      "createdAt": "2026-03-29T03:15:56.841Z",
+      "updatedAt": "2026-03-29T03:15:56.841Z"
+    },
+    {
+      "id": "lib-inspiration",
+      "name": "Inspiration Vault",
+      "description": "Save hooks, edits, and references worth reusing.",
+      "visibility": "private",
+      "createdAt": "2026-03-28T19:21:55.985Z",
+      "updatedAt": "2026-03-28T19:21:55.985Z"
+    }
+  ],
+  "items": [
+    {
+      "id": "item-1774809293401",
+      "libraryId": "lib-1774754156841",
+      "sourceUrl": "https://www.instagram.com/p/DWUhgyHE9nq/",
+      "canonicalUrl": "https://www.instagram.com/p/DWUhgyHE9nq/",
+      "sourcePlatform": "instagram",
+      "contentType": "post",
+      "title": "Migrating from OpenClaw to OpenClawed with Clawed Code and SyncThing",
+      "captionText": "6,035 likes, 219 comments - aiwithremy on March 25, 2026: \"why I uninstalled OpenClaw…\". ",
+      "creatorName": "Instagram",
+      "creatorHandle": "",
+      "thumbnailUrl": "https://scontent.cdninstagram.com/v/t51.71878-15/655815271_968885925647412_2681701910784111433_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=101&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=MSK2sbBKkdkQ7kNvwGV2awv&_nc_oc=Adpr9AZNgyWkxhqkMas-QvFhnDkc7TJFYAuN2XlVp9lOzkh9xELHcM7NJI2VXxiwctFWmdsPYgrdHSXz7iKbf8Cr&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=IHDd3V7geONMIeIJVmZCRw&_nc_ss=7a389&oh=00_AfyxFN5zOSVw4F-voDjXMUN56Fgp2z6womd38653eNJl4Q&oe=69CF32CD",
+      "primaryCategory": "tech",
+      "summary": "The creator shares their experience of uninstalling OpenClaw and switching to OpenClawed, a setup that utilizes clawed code and SyncThing to replicate OpenClaw's functionality. This setup allows for scheduled tasks and Telegram integration to run continuously on a Mac Mini. The creator prefers this setup as it integrates well with their existing workflow in clawed code.",
+      "classificationConfidence": 0.66,
+      "tags": [
+        "OpenClaw",
+        "OpenClawed",
+        "Clawed Code",
+        "SyncThing",
+        "Mac Mini",
+        "Telegram Integration",
+        "Scheduled Tasks"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T18:34:53.401Z",
+      "updatedAt": "2026-03-29T18:35:01.589Z",
+      "notes": "",
+      "userContent": "",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "story",
+          "ctaType": "link in bio",
+          "contentFormat": "talking head",
+          "creatorNiche": "AI and technology",
+          "keyFacts": [
+            "The creator uninstalled OpenClaw on their Mac Mini (claimed)",
+            "Clawed code has features that replicate OpenClaw's functionality, including scheduled tasks and Telegram integration (claimed)",
+            "The creator uses SyncThing to sync folders between their MacBook and Mac Mini (claimed)",
+            "The Mac Mini is used to run scheduled tasks and Telegram integration continuously (claimed)",
+            "The creator prefers clawed code over OpenClaw due to its integration with their existing workflow (claimed)",
+            "OpenClawed lacks model customizability, locking the user into using clawed models (claimed)",
+            "The creator shares their weekly projects and AI news in their Thursday newsletter (claimed)"
+          ],
+          "verifiedFacts": [
+            {
+              "claim": "The creator uninstalled OpenClaw on their Mac Mini",
+              "status": "unverifiable",
+              "note": "No source mentions uninstallation",
+              "source": null
+            },
+            {
+              "claim": "Clawed code has features that replicate OpenClaw's functionality, including scheduled tasks and Telegram integration",
+              "status": "unverifiable",
+              "note": "No source mentions Clawed code",
+              "source": null
+            },
+            {
+              "claim": "The creator uses SyncThing to sync folders between their MacBook and Mac Mini",
+              "status": "unverifiable",
+              "note": "No source mentions SyncThing",
+              "source": null
+            },
+            {
+              "claim": "The Mac Mini is used to run scheduled tasks and Telegram integration continuously",
+              "status": "partially_true",
+              "note": "Runs OpenClaw",
+              "source": "https://www.sh2.com/4-weeks-with-openclaw/"
+            },
+            {
+              "claim": "The creator prefers clawed code over OpenClaw due to its integration with their existing workflow",
+              "status": "unverifiable",
+              "note": "No source compares clawed code and OpenClaw",
+              "source": null
+            },
+            {
+              "claim": "OpenClawed lacks model customizability, locking the user into using clawed models",
+              "status": "unverifiable",
+              "note": "No source mentions model customizability",
+              "source": null
+            },
+            {
+              "claim": "The creator shares their weekly projects and AI news in their Thursday newsletter",
+              "status": "unverifiable",
+              "note": "No source mentions a newsletter",
+              "source": null
+            }
+          ],
+          "credibility": {
+            "score": 6,
+            "verdict": "mixed",
+            "monetization": "unknown",
+            "redFlags": [
+              "lack of concrete evidence for claims",
+              "potential bias towards clawed code"
+            ],
+            "greenFlags": [
+              "technical details provided",
+              "creator shares their workflow"
+            ],
+            "replicability": "moderate",
+            "replicabilityNote": "It would take some technical expertise and setup to replicate the creator's OpenClawed setup with SyncThing and clawed code.",
+            "hiddenRequirements": [
+              "technical expertise",
+              "existing workflow with Obsidian and clawed code"
+            ],
+            "tldr": "The video provides some technical value, but the creator's motivations and potential biases are unclear, and replicating the setup may require significant technical expertise."
+          },
+          "guide": {
+            "goal": "Replicate OpenClaw's functionality using clawed code and SyncThing on a Mac Mini",
+            "prerequisites": [
+              "Mac Mini",
+              "Clawed code",
+              "SyncThing",
+              "Telegram account",
+              "MacBook with clawed code installed"
+            ],
+            "steps": [
+              {
+                "step": 1,
+                "action": "Uninstall OpenClaw on the Mac Mini",
+                "details": "Completely remove OpenClaw from the Mac Mini to start the setup process",
+                "tools": [
+                  "Mac Mini",
+                  "OpenClaw"
+                ]
+              },
+              {
+                "step": 2,
+                "action": "Install clawed code on the Mac Mini",
+                "details": "Install clawed code to utilize its features, including scheduled tasks and Telegram integration",
+                "tools": [
+                  "Mac Mini",
+                  "Clawed code"
+                ]
+              },
+              {
+                "step": 3,
+                "action": "Set up SyncThing to sync folders between the MacBook and Mac Mini",
+                "details": "Use SyncThing to sync the Obsidian vault, operating system, and other necessary folders between the two devices",
+                "tools": [
+                  "SyncThing",
+                  "MacBook",
+                  "Mac Mini"
+                ]
+              },
+              {
+                "step": 4,
+                "action": "Configure scheduled tasks and Telegram integration in clawed code",
+                "details": "Set up scheduled tasks and Telegram integration in clawed code to utilize the features that were previously available in OpenClaw",
+                "tools": [
+                  "Clawed code",
+                  "Telegram"
+                ]
+              }
+            ],
+            "tips": [
+              "Ensure the Mac Mini is always running to maintain continuous scheduled tasks and Telegram integration",
+              "Be aware that OpenClawed lacks model customizability, locking the user into using clawed models"
+            ],
+            "resources": [
+              "Clawed code",
+              "SyncThing",
+              "Telegram",
+              "Mac Mini",
+              "MacBook",
+              "Obsidian"
+            ]
+          },
+          "lists": []
+        },
+        "transcript": "Yesterday, I uninstalled OpenClaw on my Mac mini. Instead, this bad boy is now running what I like to call OpenClawed. Yes, it literally just has clawed code installed on it. I put up a post on my Instagram story yesterday and you guys had so many questions. So let me run you through my OpenClawed setup and why I switched from OpenClaw. So I work entirely out of clawed code on my laptop, as I'm sure many of you guys do too. This is the OS folder where I work out of with all my projects going on in there. And that's my vault, my Obsidian vault with all the context and my second brain. But then clawed came out with two features that pretty much replicate all of OpenClaw's functionality. Scheduled tasks and a Telegram integration. But unless the laptop is on and running, your scheduled tasks won't go off and your Telegram integration will die. So that led me to the Mac Mini. So I uninstalled OpenClaw and I installed Claude code. Then I've used this free open source program called SyncThing to sync all my folders, like my Obsidian Vault and my operating system onto the Mac Mini. So it's like my MacBook and my Mac Mini are clones. Any changes I make in here also happen on there and any changes I make on there also happen on my Mac. including a shared dot clawed folder with all my skills. So the skills on my MacBook are also available on my Mac mini and same with all my MCPs and tools. So the idea is my Mac mini never gets unplugged. So my scheduled tasks and my Telegram integration are on there. Now don't get me wrong, OpenClaw is great and I still love it and have a lot of respect for OpenClaw. But I just do all my work in clawed code. And then now with Telegram and scheduled tasks, which are pretty much the main features I liked OpenClaw for, I can just do in clawed code. So for me, it makes sense to just use that instead. The one thing that this setup lacks though is model customizability. Like I'm locked into using the clawed models, but I'm not mad about that because I love them. If this stuff interests you, I break down exactly what I'm building and how I'm building it every week in my weekly Thursday newsletter, as well as all the AI news and updates you need to basically stay on top of what's happening. The link's in my bio to subscribe. Happy clawing."
+      }
+    },
+    {
+      "id": "item-1774757641135",
+      "libraryId": "lib-1774754156841",
+      "sourceUrl": "https://www.instagram.com/p/DWG2LtUCANS/",
+      "canonicalUrl": "https://www.instagram.com/p/DWG2LtUCANS/",
+      "sourcePlatform": "instagram",
+      "contentType": "post",
+      "title": "Accessing a Curated List of Dopamine-Inducing Sites",
+      "captionText": "17K likes, 1,273 comments - design4me__ on March 20, 2026: \"my new curated list of sites the give me a dopamine addiction\n\nlike… the details are so good\nyou catch yourself replaying the same transition again and again\n\ncomment “INSPO” and I’ll send you the full list\n\nfollow @design4me__ for more finds like this\". ",
+      "creatorName": "Instagram",
+      "creatorHandle": "",
+      "thumbnailUrl": "https://scontent-sea5-1.cdninstagram.com/v/t51.82787-15/655766067_18366559810166429_8884130139800503867_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=107&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=KtSefs2DVgoQ7kNvwHAdz5P&_nc_oc=Adq4OZ2fDgBl6yA1u5LfECJZJpQOpOMpop0IeoVGRomj8pC_-zyqk_RWEUs8sMLCXmMIqffpRvfrDhfQft_ct5OM&_nc_zt=23&_nc_ht=scontent-sea5-1.cdninstagram.com&_nc_gid=n7fkaYHNVwEdVuZHEWBEOQ&_nc_ss=7a30f&oh=00_AfwYQZopPU9GBXxyueqbmJpoZKV2rEUJ_ha65x0Ynpkjxw&oe=69CE6A49",
+      "primaryCategory": "design",
+      "summary": "The creator shares a curated list of sites that provide a dopamine addiction due to their detailed transitions. The list is available upon request, and the creator invites followers to comment for access. This method matters for those interested in design and user experience.",
+      "classificationConfidence": 0.78,
+      "tags": [
+        "design",
+        "product design",
+        "dopamine",
+        "inspiration",
+        "curated list"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T04:14:01.135Z",
+      "updatedAt": "2026-03-29T04:14:06.367Z",
+      "notes": "",
+      "userContent": "",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "none",
+          "ctaType": "comment",
+          "contentFormat": "talking head",
+          "creatorNiche": "product design",
+          "keyFacts": [
+            "The creator has a curated list of sites that give them a dopamine addiction (claimed)",
+            "The list is available upon commenting 'INSPO' on the post (claimed)",
+            "The creator's Instagram handle is @design4me__ (verified)",
+            "The post received 17K likes and 1,273 comments (verified)"
+          ],
+          "verifiedFacts": [
+            {
+              "claim": "The creator has a curated list of sites that give them a dopamine addiction",
+              "status": "unverifiable",
+              "note": "No source mentions dopamine addiction",
+              "source": null
+            },
+            {
+              "claim": "The list is available upon commenting 'INSPO' on the post",
+              "status": "unverifiable",
+              "note": "No source mentions commenting 'INSPO'",
+              "source": null
+            },
+            {
+              "claim": "The creator's Instagram handle is @design4me__",
+              "status": "unverifiable",
+              "note": "No source mentions Instagram handle",
+              "source": null
+            },
+            {
+              "claim": "The post received 17K likes and 1,273 comments",
+              "status": "unverifiable",
+              "note": "No source mentions engagement metrics",
+              "source": null
+            }
+          ],
+          "credibility": {
+            "score": 2,
+            "verdict": "funnel",
+            "monetization": "unknown",
+            "redFlags": [
+              "lack of transparency about the curated list",
+              "requirement to comment to access the list",
+              "potential self-promotion"
+            ],
+            "greenFlags": [
+              "creator has a professional background in UX/UI design",
+              "has worked with reputable companies"
+            ],
+            "replicability": "unrealistic",
+            "replicabilityNote": "It would take significant time and effort to curate a list of websites that provide a similar dopamine addiction experience, and the creator's process for selecting these sites is not transparent.",
+            "hiddenRequirements": [
+              "large existing audience",
+              "established online presence"
+            ],
+            "tldr": "This post appears to be a marketing tactic to drive engagement and promote the creator's Instagram handle, rather than providing legitimate, actionable value."
+          },
+          "lists": [
+            "A curated list of sites that give the creator a dopamine addiction (available upon commenting 'INSPO')"
+          ]
+        },
+        "transcript": "Thank you for listening."
+      }
+    },
+    {
+      "id": "item-1774757236404",
+      "libraryId": "lib-1774757232201",
+      "sourceUrl": "https://www.facebook.com/reel/855965050816522",
+      "canonicalUrl": "https://www.facebook.com/reel/855965050816522",
+      "sourcePlatform": "facebook",
+      "contentType": "reel",
+      "title": "Healing Digestive Problems with Warm Liquids and Qigong",
+      "captionText": "#greenscreen #singwiththechorus #ibs #dampdisease #skool",
+      "creatorName": "",
+      "creatorHandle": "",
+      "thumbnailUrl": "https://scontent.fyvr4-1.fna.fbcdn.net/v/t15.5256-10/640108328_782919004379542_7883657050433033691_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=596eb7&_nc_ohc=aNUes55bs3IQ7kNvwHESiH7&_nc_oc=Ado3U_x8dEvnEQx8cpQYf_CQDiAagA7uLtNX-MIB4j687C7DTEgTdxJaYJ7I-TscccViGiRHd47r0d0P3kAuQO_y&_nc_zt=23&_nc_ht=scontent.fyvr4-1.fna&_nc_gid=tZ8tHU5o5PkLIBPPGouxCQ&_nc_ss=7a30f&oh=00_AfxQQg17SrsVei6qtvheaCn5b4AIEAe_owDpPq76NxfUFw&oe=69CE8A70",
+      "primaryCategory": "fitness",
+      "summary": "The core strategy involves drinking warm liquids and practicing Qigong to heal chronic digestive problems. This method is important because the U.S. medical system often fails to address these issues effectively. By following this approach, individuals can improve their symptoms and overall health.",
+      "classificationConfidence": 0.84,
+      "tags": [
+        "digestive health",
+        "Qigong",
+        "warm liquids",
+        "chronic illness",
+        "alternative medicine",
+        "natural healing",
+        "gut health"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T04:07:16.404Z",
+      "updatedAt": "2026-03-29T04:07:23.206Z",
+      "notes": "",
+      "userContent": "",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "story",
+          "ctaType": "follow",
+          "contentFormat": "talking head",
+          "creatorNiche": "wellness",
+          "keyFacts": [
+            "A young guy fixed his digestive problems by drinking warm liquids and practicing Qigong (claimed)",
+            "The U.S. medical system is not effective in addressing chronic digestive problems (claimed)",
+            "The Chorus Circle group offers free Qigong practice twice a week (claimed)",
+            "The group has helped people heal from chronic health issues (claimed)",
+            "61K people have viewed this content (verified)",
+            "979 people have reacted to this content (verified)"
+          ],
+          "verifiedFacts": [
+            {
+              "claim": "A young guy fixed his digestive problems by drinking warm liquids and practicing Qigong",
+              "status": "unverifiable",
+              "note": "No source mentions this",
+              "source": null
+            },
+            {
+              "claim": "The U.S. medical system is not effective in addressing chronic digestive problems",
+              "status": "unverifiable",
+              "note": "No source addresses this",
+              "source": null
+            },
+            {
+              "claim": "The Chorus Circle group offers free Qigong practice twice a week",
+              "status": "unverifiable",
+              "note": "No source mentions this",
+              "source": null
+            },
+            {
+              "claim": "The group has helped people heal from chronic health issues",
+              "status": "unverifiable",
+              "note": "No source confirms this",
+              "source": null
+            },
+            {
+              "claim": "61K people have viewed this content",
+              "status": "unverifiable",
+              "note": "No source confirms this",
+              "source": null
+            },
+            {
+              "claim": "979 people have reacted to this content",
+              "status": "unverifiable",
+              "note": "No source confirms this",
+              "source": null
+            }
+          ],
+          "credibility": {
+            "score": 4,
+            "verdict": "funnel",
+            "monetization": "course",
+            "redFlags": [
+              "lack of concrete evidence for claims",
+              "vagueness about the 'Chorus Circle' group and its methods",
+              "negative tone towards the U.S. medical system without credible sources"
+            ],
+            "greenFlags": [
+              "existence of a website and social media presence",
+              "claim of free Qigong practice sessions"
+            ],
+            "replicability": "unrealistic",
+            "replicabilityNote": "It would take a significant amount of time, effort, and potentially money to replicate the claimed results, as the methods and requirements are not clearly outlined.",
+            "hiddenRequirements": [
+              "commitment to attend Qigong practice sessions",
+              "potential purchase of supplements or products from Crawford Wellness",
+              "unknown level of dedication and lifestyle changes required"
+            ],
+            "tldr": "This video appears to be a marketing funnel for Crawford Wellness's courses or products, with unsubstantiated claims and a lack of concrete evidence, rather than a source of legitimate, actionable value."
+          },
+          "guide": {
+            "goal": "Improve digestive health and reduce symptoms of chronic digestive problems",
+            "prerequisites": [
+              "access to warm liquids",
+              "ability to practice Qigong"
+            ],
+            "steps": [
+              {
+                "step": 1,
+                "action": "Drink warm liquids",
+                "details": "Avoid iced or cold drinks, opt for warm liquids instead",
+                "tools": []
+              },
+              {
+                "step": 2,
+                "action": "Practice Qigong",
+                "details": "Join the Chorus Circle group for free Qigong practice twice a week",
+                "tools": [
+                  "Chorus Circle group"
+                ]
+              }
+            ],
+            "tips": [
+              "Be consistent in practicing Qigong and drinking warm liquids"
+            ],
+            "resources": [
+              "Chorus Circle group"
+            ]
+          },
+          "lists": []
+        },
+        "transcript": "These are before and after photos of a guy who fixed his digestive problems by coming to our free school group. He didn't even find us on social media. His friend told him about the group, which warms my heart that people are talking about it. And it's all too common of a story. He's a young guy, otherwise super healthy, went on a cruise, guts fell apart, had every diagnostic test performed, saw a GI specialist. Nobody could really tell him what was going on or what to do about it. And people in the group were super helpful. And so he took course for three weeks. He drank a lot of warm liquids, nothing iced or cold, and symptoms have drastically improved. And his tongue really shows a difference. The U.S. medical system has never been that great for chronic digestive problems or mystery gut illnesses. And let's be honest, it's not really going to get any better here anytime soon, which is why we're trying to open source what we do in the clinic and what is really safe for people to be sharing with their friends and family and how they can help each other. The group is called the Chorus Circle. We have free Qigong practice twice a week, and you will find tons of stories in there of people who have successfully healed many of their chronic health issues in a very safe and repeatable way."
+      }
+    },
+    {
+      "id": "item-1774757128210",
+      "libraryId": "lib-1774754156841",
+      "sourceUrl": "https://www.facebook.com/watch/?mibextid=wwXIfr&v=722476250062812&rdid=jOalD9xfZpnAMgUg",
+      "canonicalUrl": "https://www.facebook.com/watch/?v=722476250062812",
+      "sourcePlatform": "facebook",
+      "contentType": "post",
+      "title": "The Rothschild Family's Banking Strategy and Its Impact on Global Finance",
+      "captionText": "The history you weren’t taught in school.",
+      "creatorName": "",
+      "creatorHandle": "",
+      "thumbnailUrl": "https://scontent.fyvr4-1.fna.fbcdn.net/v/t15.5256-10/429459461_1172602420821073_4924022780496239630_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=f4080e&_nc_ohc=zAw_pYvFLS0Q7kNvwHSra6X&_nc_oc=Ado4KcpQ-xkpGUvqh1JNNYfWshflNFMf-0wOBPDdq1So2QZTEC2f1GUxOaD5RZYDnlawa15BpofFP3hHfS1BU5-3&_nc_zt=23&_nc_ht=scontent.fyvr4-1.fna&_nc_gid=W54-UlTPJfqQbREPQkZ1lg&_nc_ss=7a30f&oh=00_AfyZVYur3g_CkiDk7G8TTAJEFgdTrgXohtvgSxsos4DQAg&oe=69CE6A09",
+      "primaryCategory": "finance",
+      "summary": "The Rothschild family discovered that lending money to governments was more profitable than to individuals, leading to a business model of funding both sides of wars and getting governments into debt. This strategy has had a lasting impact on global finance, particularly in the United States. The family's influence on central banking and the Federal Reserve Act has contributed to the current state of economic inequality.",
+      "classificationConfidence": 0.6,
+      "tags": [
+        "Rothschild family",
+        "central banking",
+        "Federal Reserve Act",
+        "economic inequality",
+        "global finance",
+        "banking strategy"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T04:05:28.210Z",
+      "updatedAt": "2026-03-29T04:05:36.023Z",
+      "notes": "",
+      "userContent": "",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "story",
+          "ctaType": "none",
+          "contentFormat": "talking head",
+          "creatorNiche": "finance and economics",
+          "keyFacts": [
+            "Mayor Rothschild made a discovery in the 1700s that lending money to governments was more profitable than to individuals (claimed)",
+            "The Rothschild family had five sons who were sent to five different countries to start central banks (claimed)",
+            "The Rothschilds funded both sides of the Napoleonic Wars (claimed)",
+            "Nathan Rothschild said, 'Give me control of a nation's money supply and I care not who makes its laws' (claimed)",
+            "The Rothschilds took control of the American banking system with the passage of the Federal Reserve Act in 1913 (claimed)",
+            "The 16th amendment was passed in 1913, establishing the federal income tax for the first time in American history (verified)",
+            "The Federal Reserve Act gave a small group of powerful bankers a monopoly over the printing of the American dollar (claimed)",
+            "The Rothschilds' business model was to get governments and people into debt (claimed)"
+          ],
+          "verifiedFacts": [
+            {
+              "claim": "Mayor Rothschild made a discovery in the 1700s that lending money to governments was more profitable than to individuals",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            },
+            {
+              "claim": "The Rothschild family had five sons who were sent to five different countries to start central banks",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            },
+            {
+              "claim": "The Rothschilds funded both sides of the Napoleonic Wars",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            },
+            {
+              "claim": "Nathan Rothschild said, 'Give me control of a nation's money supply and I care not who makes its laws'",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            },
+            {
+              "claim": "The Rothschilds took control of the American banking system with the passage of the Federal Reserve Act in 1913",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            },
+            {
+              "claim": "The 16th amendment was passed in 1913, establishing the federal income tax for the first time in American history",
+              "status": "verified",
+              "note": "Historical fact",
+              "source": null
+            },
+            {
+              "claim": "The Federal Reserve Act gave a small group of powerful bankers a monopoly over the printing of the American dollar",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            },
+            {
+              "claim": "The Rothschilds' business model was to get governments and people into debt",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            }
+          ],
+          "credibility": {
+            "score": 2,
+            "verdict": "funnel",
+            "monetization": "course",
+            "redFlags": [
+              "unverified claims",
+              "sensationalized history",
+              "lack of credible sources",
+              "promoting a paid library"
+            ],
+            "greenFlags": [
+              "engaging narrative",
+              "interesting historical context"
+            ],
+            "replicability": "unrealistic",
+            "replicabilityNote": "It would take extensive historical research and fact-checking to replicate the claims made in the video, which are largely unverified and lack credible sources.",
+            "hiddenRequirements": [
+              "prior knowledge of history",
+              "critical thinking skills to evaluate claims"
+            ],
+            "tldr": "This video is a marketing funnel promoting a paid library of 'hidden history' content, with unverified claims and a lack of credible sources."
+          },
+          "lists": [
+            "The five countries where the Rothschild sons started central banks: Germany, Austria, England, Italy, and France",
+            "Key events in the Rothschild family's history: the Napoleonic Wars, the Battle of Waterloo, the passage of the Federal Reserve Act"
+          ]
+        },
+        "transcript": "Most powerful banker in the world just died, and when you study his family, it becomes clear why people can't afford homes and college. The story goes back to the 1700s and a banker named Mayor Rothschild, and he made an amazing discovery that there was more wealth lending money to governments than individual people. And to stay with me, because this will explain why Gen Z can't afford anything. Rothschild would have five sons who he would send to five different countries across Europe to start central banks. Germany, Austria, England, Italy, and France. And by the early 1800s, the Rothschild family was funding both sides of the Napoleonic Wars, which was the real World War I. And funding both sides of wars would become part of the business model. Well, Napoleon would be defeated at the Battle of Waterloo. And the Rothschilds had gotten the news before everyone else. they knew that England won the war. Well they start selling off all their English war bonds and they make sure everyone could see them do it And when everyone saw the Rothschilds selling their bonds they started to sell theirs They assumed that the Rothschilds had information that England was going to lose the war. And when everyone started selling their war bonds the Rothschilds bought them back for pennies on the dollar. And later that week when everyone else found that England won the war the Rothschilds basically owned the country. And as Nathan Rothschild said, give me control of a nation's money supply and I care not who makes its laws. The business model had become to get governments and people into debt. And when the Rothschilds saw a young America, they saw opportunity. And in 1816, they found their way into American central banking with the second bank of the United States. and your money would be worth even less today if Andrew Jackson hadn't come along and saved the country He started what are known as the bank wars He balanced the budget paid off America debt and ended the charter of the second Bank of the United States And although an assassin was sent after Jackson he would miss both shots and Jackson would proceed to beat him with a cane. That's why Jackson is on the $20 bill. They're mocking him, and they're mocking you and me. But 77 years later, the Rothschilds would take control of the American banking system with the passage of the Federal Reserve Act. That's what this book is about. It gave a small group of powerful bankers a monopoly over the printing of the American dollar. And for every dollar they print, they're paid back at interest. This is why the 16th amendment was passed that same year, 1913. It established the federal income tax for the first time in American history. When they print this money, they get paid back at interest with our tax dollars. And there hadn't been a federal income tax for the first 137 years that America was a country And these taxes go to paying back the bankers at interest not the roads and the military like everyone thinks It u"
+      }
+    },
+    {
+      "id": "item-1774756464533",
+      "libraryId": "lib-inspiration",
+      "sourceUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "canonicalUrl": "https://www.youtube.com/watch?v=rfscVS0vtbw",
+      "sourcePlatform": "youtube",
+      "contentType": "video",
+      "title": "Installing Python and Setting Up a Text Editor for Beginners",
+      "captionText": "",
+      "creatorName": "freeCodeCamp.org",
+      "creatorHandle": "@freecodecamp-org",
+      "thumbnailUrl": "https://i.ytimg.com/vi/rfscVS0vtbw/hqdefault.jpg",
+      "primaryCategory": "tech",
+      "summary": "This tutorial teaches beginners how to install Python on their computer and set up a text editor to start programming. Python is a popular and easy-to-use language with a low learning curve, making it perfect for beginners. By following this tutorial, viewers can start writing their first Python programs in seconds.",
+      "classificationConfidence": 0.66,
+      "tags": [
+        "Python",
+        "programming",
+        "beginners",
+        "installation",
+        "text editor"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T03:54:24.533Z",
+      "updatedAt": "2026-03-29T03:54:28.872Z",
+      "notes": "",
+      "userContent": "",
+      "metadataJson": {
+        "extractionMethod": "youtube-oembed",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "tutorial",
+          "ctaType": "none",
+          "contentFormat": "screen recording",
+          "creatorNiche": "programming education",
+          "keyFacts": [
+            "Python is one of the most popular programming languages (claimed)",
+            "Python has two major versions: Python 2 and Python 3 (verified)",
+            "The current version of Python 2 is 2.7.1.4 (claimed)",
+            "The current version of Python 3 is 3.6.3 (claimed)",
+            "Python has a low learning curve (claimed)",
+            "Python is easy to use (claimed)",
+            "More and more developers are moving their projects to Python (claimed)"
+          ],
+          "verifiedFacts": [
+            {
+              "claim": "Python is one of the most popular programming languages",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            },
+            {
+              "claim": "Python has two major versions: Python 2 and Python 3",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            },
+            {
+              "claim": "The current version of Python 2 is 2.7.1.4",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            },
+            {
+              "claim": "The current version of Python 3 is 3.6.3",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            },
+            {
+              "claim": "Python has a low learning curve",
+              "status": "verified",
+              "note": "Easy to pick up",
+              "source": "https://www.python.org/about/"
+            },
+            {
+              "claim": "Python is easy to use",
+              "status": "verified",
+              "note": "Easy to learn",
+              "source": "https://www.python.org//"
+            },
+            {
+              "claim": "More and more developers are moving their projects to Python",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            }
+          ],
+          "credibility": {
+            "score": 8,
+            "verdict": "legitimate",
+            "monetization": "none",
+            "redFlags": [],
+            "greenFlags": [
+              "free resource",
+              "established creator",
+              "transparent curriculum"
+            ],
+            "replicability": "easy",
+            "replicabilityNote": "It would take basic computer skills and dedication to replicate the learning outcomes presented in the video",
+            "hiddenRequirements": [],
+            "tldr": "A legitimate and free Python course for beginners with no apparent monetization or hidden requirements"
+          },
+          "guide": {
+            "goal": "Install Python and set up a text editor to start programming",
+            "prerequisites": [
+              "A computer with internet access"
+            ],
+            "steps": [
+              {
+                "step": 1,
+                "action": "Go to the Python download page",
+                "details": "Open a web browser and navigate to www.python.org/downloads",
+                "tools": [
+                  "web browser"
+                ]
+              },
+              {
+                "step": 2,
+                "action": "Download the desired version of Python",
+                "details": "Click on the download button for either Python 2 or Python 3",
+                "tools": [
+                  "www.python.org/downloads"
+                ]
+              },
+              {
+                "step": 3,
+                "action": "Install Python on your computer",
+                "details": "Follow the installation instructions for your operating system",
+                "tools": [
+                  "Python installer"
+                ]
+              },
+              {
+                "step": 4,
+                "action": "Install a text editor",
+                "details": "Choose a text editor to use for writing Python programs",
+                "tools": [
+                  "text editor"
+                ]
+              }
+            ],
+            "tips": [
+              "Make sure to download the correct version of Python for your needs"
+            ],
+            "resources": [
+              "www.python.org/downloads"
+            ]
+          },
+          "lists": []
+        },
+        "transcript": "In this course, I'm going to teach you everything you need to know to get started programming in Python. Now, Python is one of the most popular programming languages out there. And it's by far one of the most sought after for jobs. And so if you're trying to get a job or you're trying to, you know, automate your life, or you're trying to write awesome scripts to do a bunch of different things, then Python's for you. Honestly, more and more developers every day are moving their projects over to Python because it's such a powerful and it's such an easy to use language. A lot of programming languages out there just aren't very beginner friendly. There's a lot of syntax. There's a lot of like little things that if you get wrong, the program will yell at you. Python is the complete opposite of that. You basically just type out what you want to do and Python does it. It's that simple. There's not a whole lot of syntax to learn. The learning curve is literally zero. You jump in, you can start writing your first program in seconds. In this course, I'm going to teach you guys everything you need to know to get started in Python. I designed this course, especially for Python. And each lesson has been specially designed with examples that will help you along the way with so many people starting to learn Python. The question isn't, why should you learn Python? The question is, why shouldn't you? And I think for a lot of people, the reason they might not want to learn Python is because they're intimidated or they're afraid that it's going to be too hard. Trust me, I am going to hold your hand through this entire course. We're going to talk about all the core concepts in Python. We're going to look at everything you need to know to start programming in Python and start being confident and start writing scripts and start writing programs that are awesome and doing cool things in your life. Anyway, I'm super pumped to be teaching you guys Python. I can't wait to get started in this course. And I hope you guys stick around and follow along with the course and learn this amazing programming language. In this tutorial, I'm going to show you guys how to install Python onto your computer. And we're also going to install a text editor that we can use to write our Python programs in. So the first order of business is to actually install Python on your computer. So what we want to do is head over to our web browser. And you want to go over here to this page, it's just www.python.org forward slash downloads. And on this page, there's going to be two buttons down here. And it's just going to say download Python 3.6.3. And at least that's the version that I have right now or download Python 2.7.1.4. So here's the thing about Python, there's actually two major versions of Python that are in use currently. There's Python two, and there's Python three. So you can see over here, this is like 2.7.1.4. Basically, any Python two version we would just refer to as like Python two. "
+      }
+    },
+    {
+      "id": "item-1774756253009",
+      "libraryId": "lib-1774754156841",
+      "sourceUrl": "https://www.facebook.com/reel/1434840358127012",
+      "canonicalUrl": "https://www.facebook.com/reel/1434840358127012",
+      "sourcePlatform": "facebook",
+      "contentType": "reel",
+      "title": "3 Things You Didn't Know You Could Do with Figma Make",
+      "captionText": "3 things you didnt know you could do with Figma Make #ai #tech #FigmaPartner",
+      "creatorName": "",
+      "creatorHandle": "",
+      "thumbnailUrl": "https://scontent.fyvr4-1.fna.fbcdn.net/v/t51.71878-15/657328581_826182469801753_973565358343263501_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=a27664&_nc_ohc=rWXaQ4rmXL4Q7kNvwGLuek4&_nc_oc=AdpgwPHuWR-7SxX76RQuewLtnC1-0GlwDEC2oqkXg3FObrBLS_FIo5SiFdh1pI03_C5yCzZUCctXRZQiDt2CDhCJ&_nc_zt=23&_nc_ht=scontent.fyvr4-1.fna&_nc_gid=L4rkopCLtRDB-tIFKq78Kw&_nc_ss=7a30f&oh=00_Afwnf5uo7w4-_UA8r9F3TyQufv9l9jVOGnWlN-ol4TyEpg&oe=69CE608A",
+      "primaryCategory": "tech",
+      "summary": "This Facebook reel discusses three lesser-known features of Figma Make, a design tool that utilizes AI to streamline the design process. The content highlights the tool's ability to generate interactive prototypes and multiple design options, making it a useful reference for designers and tech enthusiasts. By watching this reel, viewers can learn how to leverage Figma Make to improve their design workflow.",
+      "classificationConfidence": 0.72,
+      "tags": [
+        "Figma",
+        "AI",
+        "design",
+        "tech",
+        "productivity"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T03:50:53.009Z",
+      "updatedAt": "2026-03-29T03:50:59.010Z",
+      "notes": "",
+      "userContent": "",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "tutorial hook",
+          "ctaType": "comment engagement",
+          "contentFormat": "talking head",
+          "creatorNiche": "tech",
+          "keyFacts": [
+            "Figma Make can generate a full clickable prototype in minutes from a product requirement doc (claimed, unverified)",
+            "Figma Make can generate multiple versions of the same screen at the same time (claimed, unverified)",
+            "Figma Make pulls design elements from the user's existing design system (claimed, unverified)",
+            "Using Figma Make can reduce design exploration time from a full day to about 10 minutes (claimed, unverified)"
+          ],
+          "verifiedFacts": [
+            {
+              "claim": "Figma Make can generate a full clickable prototype in minutes from a product requirement doc",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            },
+            {
+              "claim": "Figma Make can generate multiple versions of the same screen at the same time",
+              "status": "unverifiable",
+              "note": "No source mentions",
+              "source": null
+            },
+            {
+              "claim": "Figma Make pulls design elements from the user's existing design system",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            },
+            {
+              "claim": "Using Figma Make can reduce design exploration time from a full day to about 10 minutes",
+              "status": "unverifiable",
+              "note": "No source mentions",
+              "source": null
+            }
+          ],
+          "credibility": {
+            "score": 6,
+            "verdict": "mixed",
+            "monetization": "unknown",
+            "redFlags": [
+              "unverified claims",
+              "lack of concrete examples",
+              "call-to-action to comment for a beginner's guide"
+            ],
+            "greenFlags": [
+              "specific features of Figma Make are highlighted",
+              "creator seems to have knowledge of the tool"
+            ],
+            "replicability": "moderate",
+            "replicabilityNote": "It would actually take having access to Figma Make and a basic understanding of design principles to replicate the results shown in the video.",
+            "hiddenRequirements": [
+              "access to Figma Make",
+              "existing design system",
+              "basic design knowledge"
+            ],
+            "tldr": "The video provides some valuable information about Figma Make's features, but the creator's intentions and the validity of their claims are unclear, making it a mixed bag of legitimate value and potential marketing."
+          },
+          "lists": [
+            "1. Paste a whole product requirement doc and get a full clickable prototype in minutes",
+            "2. Generate multiple versions of the same screen at the same time",
+            "3. Figma Make pulls from your actual components, brand colors, and typography"
+          ]
+        },
+        "transcript": "are not talking enough about this, but here are three things that you didn't know you could do with Figma Mate. You can paste a whole product requirement stock and get a full clickable prototype in minutes. It doesn't give you wireframes or static screens. It gives you a full interactive workflow with your exact components from your design system. This one's my favorite. You can generate multiple versions of the same screen at the same time. Instead of designing one direction and hoping that it's right, Figma Mate gives you four different design options that you can compare side by side. I use this constantly because it allows me to pick one that I like, iterate on that, and move on. What used to take me a full day of exploration takes me about 10 minutes now. Your Your existing design system carries over automatically and this is what makes it different from every other AI design tool out there. Figma Make pulls from your actual components, your brand colors and your typography, which means that every single output that you make flows with how your product looks instead of looking like generic AI at output. You're building on top of the work that you already done instead of starting from scratch every time. I created a beginner's guide on how to use Figma Make so you can try it out as soon as possible. Just comment Figma and I'll send it to you. Follow for more advice and news on tech and AI."
+      }
+    },
+    {
+      "id": "item-1774756232354",
+      "libraryId": "lib-1774754156841",
+      "sourceUrl": "https://www.facebook.com/reel/894163550335684",
+      "canonicalUrl": "https://www.facebook.com/reel/894163550335684",
+      "sourcePlatform": "facebook",
+      "contentType": "reel",
+      "title": "Weekly AI Updates: New Tools and Models",
+      "captionText": "Facebook",
+      "creatorName": "",
+      "creatorHandle": "",
+      "thumbnailUrl": "https://scontent.fyvr4-1.fna.fbcdn.net/v/t51.71878-15/638342177_1472285921080625_891401894374338054_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=a27664&_nc_ohc=y5L1dS51bKsQ7kNvwHjeb5-&_nc_oc=AdqnN1T8uJMlFd1rxAvRdYpqdZA0VmoW0HALLhk9bpcp-0Rjzi2_nLTraRuwwEAGwvhCU1nLWzbKoWs9yFMUNTzo&_nc_zt=23&_nc_ht=scontent.fyvr4-1.fna&_nc_gid=A6FjpEasB1w2YTnOW0CYqA&_nc_ss=7a30f&oh=00_AfyAZ4DLoYNkViAOf21ID2yPbcC9V4et4FV3p3e6EuHk8w&oe=69CE683E",
+      "primaryCategory": "tech",
+      "summary": "This Facebook reel provides a weekly update on the latest developments in AI, covering new tools and models that can clone voices, edit images in real-time, and more. It's a useful reference for those interested in staying up-to-date with the latest advancements in AI. The content is presented in a concise and engaging manner, making it easy to quickly grasp the key points.",
+      "classificationConfidence": 0.54,
+      "tags": [
+        "AI",
+        "technology",
+        "innovation",
+        "machine learning",
+        "voice cloning",
+        "image editing"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T03:50:32.354Z",
+      "updatedAt": "2026-03-29T03:50:39.276Z",
+      "notes": "",
+      "userContent": "",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "none detected",
+          "ctaType": "comment engagement",
+          "contentFormat": "talking head",
+          "creatorNiche": "tech reviews",
+          "keyFacts": [
+            "Alibaba released QN3DTS, a free open-source voice model that clones any voice from just 3 seconds of audio (claimed, unverified)",
+            "China's ZD.AI dropped GLM 4.7 flash for free, which encodes benchmarks and costs $3 per month or zero if run locally (claimed, unverified)",
+            "Kriya AI unveiled real-time complex image editing, allowing users to paint, sketch, or describe changes and watch images transform instantly (claimed, unverified)",
+            "Runway dropped Gen 4.5, the number 1 ranked text-to-video model in the world, beating Google and OpenAI (claimed, unverified)",
+            "LTS launched audio-to-video generation with 11 laps, turning voice, music, and sound effects into cinematic 4K video (claimed, unverified)"
+          ],
+          "verifiedFacts": [
+            {
+              "claim": "Alibaba released QN3DTS, a free open-source voice model that clones any voice from just 3 seconds of audio",
+              "status": "partially_true",
+              "note": "Model is Qwen3-TTS, Source 1",
+              "source": "https://pub.towardsai.net/alibaba-just-open-sourced-voice-cloning-that-works-in-3-seconds-7ad5d3f6b9fe"
+            },
+            {
+              "claim": "China's ZD.AI dropped GLM 4.7 flash for free, which encodes benchmarks and costs $3 per month or zero if run locally",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            },
+            {
+              "claim": "Kriya AI unveiled real-time complex image editing, allowing users to paint, sketch, or describe changes and watch images transform instantly",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            },
+            {
+              "claim": "Runway dropped Gen 4.5, the number 1 ranked text-to-video model in the world, beating Google and OpenAI",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            },
+            {
+              "claim": "LTS launched audio-to-video generation with 11 laps, turning voice, music, and sound effects into cinematic 4K video",
+              "status": "unverifiable",
+              "note": "No source found",
+              "source": null
+            }
+          ],
+          "credibility": {
+            "score": 2,
+            "verdict": "funnel",
+            "monetization": "unknown",
+            "redFlags": [
+              "unverified claims",
+              "lack of credible sources",
+              "vague call-to-action"
+            ],
+            "greenFlags": [],
+            "replicability": "unrealistic",
+            "replicabilityNote": "It would take significant technical expertise and resources to replicate the claimed AI models and tools.",
+            "hiddenRequirements": [
+              "technical expertise in AI and machine learning",
+              "access to specialized hardware and software"
+            ],
+            "tldr": "This video appears to be a marketing funnel with unverified claims and a vague call-to-action, likely promoting a course or service related to AI and machine learning."
+          },
+          "lists": [
+            "1. Alibaba releases QN3DTS, a free open-source voice model",
+            "2. LTS launches audio-to-video generation",
+            "3. Kriya AI unveils real-time complex image editing",
+            "4. China's ZD.AI drops GLM 4.7 flash for free",
+            "5. Runway drops Gen 4.5, the number 1 ranked text-to-video model",
+            "6. Anthropic launches Claude in Excel"
+          ]
+        },
+        "transcript": "China just dropped a free AI voice model that clones any voice in 3 seconds while this new tool lets you edit images in real time. And that's not all, here's everything that happened in AI this week in under 60 seconds. At number 6, Anthropic launches Claude in Excel letting you analyze entire multi-tab workbooks, debug formulas with cell level citations and build financial models directly in your spreadsheets. Number 5, Alibaba releases QN3DTS, a free open source voice model that clones any voice from just 3 seconds of audio and supports 10 languages with 49 different character voices. Number 4, China's ZD.AI drops GLM 4.7 flash for free, crashing Claude, Sohn and GPT-5, encoding benchmarks while costing just $3 per month or zero if you run it locally. Number 3, Runway drops Gen 4.5, the number 1 ranked text to video model in the world, beating Google and OpenAI with unprecedented physics accuracy and cinematic quality at 1080p and 30fps. Number 2, LTS launches audio to video generation with 11 laps turning voice, music and sound effects into cinematic 4K video. And at number 1, Kriya AI unveils real-time complex image editing, letting you paint, sketch or describe changes and watch your images transform instantly as you create. Want to try them out? Comment AI and I'll send it to you."
+      }
+    },
+    {
+      "id": "item-1774755275726",
+      "libraryId": "lib-1774754156841",
+      "sourceUrl": "https://www.facebook.com/photo.php?fbid=1273116454912430&set=a.449790473911703&type=3&mibextid=wwXIfr&rdid=mSGDi0A5m53wBkkw&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1CB12muzvw%2F%3Fmibextid%3DwwXIfr#",
+      "canonicalUrl": "https://www.facebook.com/photo.php?fbid=1273116454912430&set=a.449790473911703&type=3",
+      "sourcePlatform": "facebook",
+      "contentType": "carousel",
+      "title": "Untitled clip",
+      "captionText": "Facebook",
+      "creatorName": "",
+      "creatorHandle": "",
+      "thumbnailUrl": "",
+      "primaryCategory": "tech",
+      "summary": "This carousel content from Facebook seems to be about the platform itself. It could be useful as a reference for understanding Facebook's features or for educational purposes.",
+      "classificationConfidence": 0.54,
+      "tags": [
+        "social media",
+        "platform",
+        "carousel",
+        "content",
+        "Facebook"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T03:34:35.726Z",
+      "updatedAt": "2026-03-29T03:34:39.683Z",
+      "notes": "",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "none detected",
+          "ctaType": "none detected",
+          "contentFormat": "carousel",
+          "creatorNiche": "other",
+          "keyFacts": [],
+          "credibility": {
+            "score": 2,
+            "verdict": "funnel",
+            "monetization": "course",
+            "redFlags": [
+              "unknown creator",
+              "lack of transparency",
+              "overly promotional language in related sources",
+              "high risk verdict from DF4IT analysis"
+            ],
+            "greenFlags": [],
+            "replicability": "unrealistic",
+            "replicabilityNote": "It would take a significant amount of time, effort, and resources to replicate the claimed results, if they are even possible at all.",
+            "hiddenRequirements": [
+              "large existing audience",
+              "prior knowledge of YouTube automation or copywriting",
+              "substantial financial investment"
+            ],
+            "tldr": "This video content appears to be a marketing funnel for a potentially overpriced and ineffective course, with unrealistic income claims and a lack of transparency."
+          },
+          "lists": []
+        },
+        "transcript": "Facebook"
+      }
+    },
+    {
+      "id": "item-1774754560358",
+      "libraryId": "lib-1774754156841",
+      "sourceUrl": "https://www.facebook.com/reel/894163550335684",
+      "canonicalUrl": "https://www.facebook.com/reel/894163550335684",
+      "sourcePlatform": "facebook",
+      "contentType": "reel",
+      "title": "AI Innovations Roundup: Voice Cloning, Real-Time Image Editing, and More",
+      "captionText": "Facebook",
+      "creatorName": "",
+      "creatorHandle": "",
+      "thumbnailUrl": "https://scontent.fyvr4-1.fna.fbcdn.net/v/t51.71878-15/638342177_1472285921080625_891401894374338054_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=a27664&_nc_ohc=y5L1dS51bKsQ7kNvwHjeb5-&_nc_oc=AdqnN1T8uJMlFd1rxAvRdYpqdZA0VmoW0HALLhk9bpcp-0Rjzi2_nLTraRuwwEAGwvhCU1nLWzbKoWs9yFMUNTzo&_nc_zt=23&_nc_ht=scontent.fyvr4-1.fna&_nc_gid=dxIIIAESwVCK2YWuk8DfOg&_nc_ss=7a30f&oh=00_AfwrkxIixbZQSlPiKN6oIBXALnPGktwAQnhC910y50pEow&oe=69CE683E",
+      "primaryCategory": "tech",
+      "summary": "This Facebook reel provides a concise overview of the latest advancements in AI technology, including voice cloning, real-time image editing, and text-to-video models. It's a valuable reference for staying updated on AI trends and innovations.",
+      "classificationConfidence": 0.54,
+      "tags": [
+        "AI",
+        "technology",
+        "voice cloning",
+        "image editing",
+        "text-to-video",
+        "innovations"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T03:22:40.358Z",
+      "updatedAt": "2026-03-29T03:22:59.513Z",
+      "notes": "",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "story opener",
+          "ctaType": "comment engagement",
+          "contentFormat": "talking head",
+          "creatorNiche": "tech reviews",
+          "keyFacts": [
+            "Anthropic launches Claude in Excel, allowing analysis of multi-tab workbooks and building financial models directly in spreadsheets (claimed, unverified).",
+            "Alibaba releases QN3DTS, a free open source voice model that clones any voice from just 3 seconds of audio and supports 10 languages with 49 different character voices (claimed, unverified).",
+            "ZD.AI drops GLM 4.7 flash for free, which is competitive with Claude, Sohn, and GPT-5 in encoding benchmarks and costs just $3 per month or zero if run locally (claimed, unverified).",
+            "Runway drops Gen 4.5, the number 1 ranked text to video model in the world, beating Google and OpenAI with unprecedented physics accuracy and cinematic quality at 1080p and 30fps (claimed, unverified).",
+            "LTS launches audio to video generation with 11 laps, turning voice, music, and sound effects into cinematic 4K video (claimed, unverified).",
+            "Kriya AI unveils real-time complex image editing, allowing users to paint, sketch, or describe changes and watch images transform instantly as they create (claimed, unverified)."
+          ],
+          "verifiedFacts": [
+            {
+              "claim": "Anthropic launches Claude in Excel, allowing analysis of multi-tab workbooks and building financial models directly in spreadsheets",
+              "status": "unverifiable",
+              "note": "Not mentioned in sources",
+              "source": null
+            },
+            {
+              "claim": "Alibaba releases QN3DTS, a free open source voice model that clones any voice from just 3 seconds of audio and supports 10 languages with 49 different character voices",
+              "status": "unverifiable",
+              "note": "Not mentioned in sources",
+              "source": null
+            },
+            {
+              "claim": "ZD.AI drops GLM 4.7 flash for free, which is competitive with Claude, Sohn, and GPT-5 in encoding benchmarks and costs just $3 per month or zero if run locally",
+              "status": "unverifiable",
+              "note": "Not mentioned in sources",
+              "source": null
+            },
+            {
+              "claim": "Runway drops Gen 4.5, the number 1 ranked text to video model in the world, beating Google and OpenAI with unprecedented physics accuracy and cinematic quality at 1080p and 30fps",
+              "status": "unverifiable",
+              "note": "Not mentioned in sources",
+              "source": null
+            },
+            {
+              "claim": "LTS launches audio to video generation with 11 laps, turning voice, music, and sound effects into cinematic 4K video",
+              "status": "unverifiable",
+              "note": "Not mentioned in sources",
+              "source": null
+            },
+            {
+              "claim": "Kriya AI unveils real-time complex image editing, allowing users to paint, sketch, or describe changes and watch images transform instantly as they create",
+              "status": "unverifiable",
+              "note": "Not mentioned in sources",
+              "source": null
+            }
+          ],
+          "credibility": {
+            "score": 2,
+            "verdict": "funnel",
+            "monetization": "unknown",
+            "redFlags": [
+              "unverified claims",
+              "lack of credible sources",
+              "vague language",
+              "call-to-action to comment 'AI' for more information"
+            ],
+            "greenFlags": [],
+            "replicability": "unrealistic",
+            "replicabilityNote": "It would take significant technical expertise and resources to replicate the claimed AI advancements and tools.",
+            "hiddenRequirements": [
+              "technical expertise in AI and machine learning",
+              "access to specific AI tools and software"
+            ],
+            "tldr": "This video appears to be a marketing funnel with unverified claims and a call-to-action, lacking credible sources and substance."
+          },
+          "lists": [
+            "1. Anthropic launches Claude in Excel",
+            "2. Alibaba releases QN3DTS",
+            "3. China's ZD.AI drops GLM 4.7 flash",
+            "4. Runway drops Gen 4.5",
+            "5. LTS launches audio to video generation",
+            "6. Kriya AI unveils real-time complex image editing"
+          ]
+        },
+        "transcript": "China just dropped a free AI voice model that clones any voice in 3 seconds while this new tool lets you edit images in real time. And that's not all, here's everything that happened in AI this week in under 60 seconds. At number 6, Anthropic launches Claude in Excel letting you analyze entire multi-tab workbooks, debug formulas with cell level citations and build financial models directly in your spreadsheets. Number 5, Alibaba releases QN3DTS, a free open source voice model that clones any voice from just 3 seconds of audio and supports 10 languages with 49 different character voices. Number 4, China's ZD.AI drops GLM 4.7 flash for free, crashing Claude, Sohn and GPT-5, encoding benchmarks while costing just $3 per month or zero if you run it locally. Number 3, Runway drops Gen 4.5, the number 1 ranked text to video model in the world, beating Google and OpenAI with unprecedented physics accuracy and cinematic quality at 1080p and 30fps. Number 2, LTS launches audio to video generation with 11 laps turning voice, music and sound effects into cinematic 4K video. And at number 1, Kriya AI unveils real-time complex image editing, letting you paint, sketch or describe changes and watch your images transform instantly as you create. Want to try them out? Comment AI and I'll send it to you."
+      }
+    },
+    {
+      "id": "item-1774754158314",
+      "libraryId": "lib-1774754156841",
+      "sourceUrl": "https://www.facebook.com/reel/2321016378388492",
+      "canonicalUrl": "https://www.facebook.com/reel/2321016378388492",
+      "sourcePlatform": "facebook",
+      "contentType": "reel",
+      "title": "Recreating a Successful Western History and Philosophy Channel",
+      "captionText": "I found a channel posting daily videos about western history and philosophy. Loyal audience. Consistent views. Untapped niche.\n\nSo I built one just like it…\n\nHere’s exactly what I did (and what most...",
+      "creatorName": "",
+      "creatorHandle": "",
+      "thumbnailUrl": "https://scontent.fyvr4-1.fna.fbcdn.net/v/t15.5256-10/658868958_787064147430661_4741958551724670857_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=a27664&_nc_ohc=CN_893pt7FIQ7kNvwFCXTk7&_nc_oc=Adrc8pe9kBRDpoPbKJsLnxdO-1YxqOeqO-XWVo9fZG0D5Ofvue6VAxhDD8QEUtOFseuMyKivX0e8nVzsfIcyMOJ7&_nc_zt=23&_nc_ht=scontent.fyvr4-1.fna&_nc_gid=nTTemO4_dBlWBIWl5bhKuA&_nc_ss=7a30f&oh=00_AfxLotyJjk_s9rWE3Q4JKSjTAHiSI0cgeJNIkVwErvzhIQ&oe=69CE845A",
+      "primaryCategory": "business",
+      "summary": "This content outlines the strategy used to replicate a successful YouTube channel focused on Western history and philosophy, detailing the research, AI tools, and team management that led to significant growth and revenue in five months.",
+      "classificationConfidence": 0.84,
+      "tags": [
+        "western history",
+        "philosophy",
+        "channel growth",
+        "content strategy",
+        "AI tools",
+        "revenue",
+        "YouTube"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T03:15:58.314Z",
+      "updatedAt": "2026-03-29T03:16:07.725Z",
+      "notes": "",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "story opener",
+          "ctaType": "comment engagement",
+          "contentFormat": "talking head",
+          "creatorNiche": "content creation and strategy",
+          "keyFacts": [
+            "Built a channel similar to an existing one with loyal audience and consistent views in an untapped niche (claimed, unverified).",
+            "Utilized AI tools Claude and Gemini to analyze the original channel and find gaps in the market (claimed, unverified).",
+            "Generated over $22,500 in revenue, 1.8M views, and 564K watch hours in five months (claimed, unverified)."
+          ],
+          "verifiedFacts": [
+            {
+              "claim": "Built a channel similar to an existing one with loyal audience and consistent views in an untapped niche",
+              "status": "unverifiable",
+              "note": "No source addresses this claim",
+              "source": null
+            },
+            {
+              "claim": "Utilized AI tools Claude and Gemini to analyze the original channel and find gaps in the market",
+              "status": "unverifiable",
+              "note": "No source mentions this",
+              "source": null
+            },
+            {
+              "claim": "Generated over $22,500 in revenue, 1.8M views, and 564K watch hours in five months",
+              "status": "unverifiable",
+              "note": "No source confirms this",
+              "source": null
+            }
+          ],
+          "lists": [
+            "1. Researched topics and titles before uploading any video.",
+            "2. Used Claude AI to analyze the original channel's performance.",
+            "3. Used Gemini to find untapped trends in the niche.",
+            "4. Created title frameworks based on successful patterns.",
+            "5. Hired a full content team on Upwork and managed through Trello.",
+            "6. Focused on strategic decisions rather than filming or editing."
+          ]
+        },
+        "transcript": "I used Claude AI to replicate this YouTube channel. And in five months, I've made over $22,000. Let me show you exactly how I did it. The channel Thinking West uploads content about Western history, philosophy, deep education."
+      }
+    },
+    {
+      "id": "item-1774753009004",
+      "libraryId": "lib-inspiration",
+      "sourceUrl": "https://www.facebook.com/reel/906245092032457",
+      "canonicalUrl": "https://www.facebook.com/reel/906245092032457",
+      "sourcePlatform": "facebook",
+      "contentType": "reel",
+      "title": "Conspiracy Theories About Howard Lutnick and Historical Financial Events",
+      "captionText": "This is about Howard Lutnick, and is 100% conspiracy. Nothing I’m saying is factual and should be taken as entertainment only.\n\n(Also no, the video was not taken down by anyone. I had forgotten to...",
+      "creatorName": "",
+      "creatorHandle": "",
+      "thumbnailUrl": "https://scontent.fyvr4-1.fna.fbcdn.net/v/t51.82787-15/650835598_18398624644151146_2493090171946003547_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=a27664&_nc_ohc=vl82V4QsdCUQ7kNvwFqQHlv&_nc_oc=Adr0AyAHS2I35ePyY_YUr7OgPi5xGzfsUCiwBGxson8VxZRGO0TybYkhpcxv0F6TL0-wVZOaCPjIXQafrWeh0PU3&_nc_zt=23&_nc_ht=scontent.fyvr4-1.fna&_nc_gid=UdWZPgQfQoo7FB1YG5-YJA&_nc_ss=7a30f&oh=00_Afwv3YyMRns0_jFZdP7N-MrWDKgt7qugb37uMI2QsWeJQA&oe=69CE6B27",
+      "primaryCategory": "finance",
+      "summary": "This Facebook reel discusses various conspiracy theories surrounding Howard Lutnick and historical financial events involving the Rothschilds and other financial institutions. It serves as a reference for understanding the spread of misinformation and conspiracy theories on social media.",
+      "classificationConfidence": 0.72,
+      "tags": [
+        "conspiracy",
+        "finance",
+        "history",
+        "Rothschilds",
+        "J.P. Morgan",
+        "Federal Reserve",
+        "De Beers",
+        "media"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-29T02:56:49.004Z",
+      "updatedAt": "2026-03-29T02:56:58.169Z",
+      "notes": "",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "story opener",
+          "ctaType": "comment engagement",
+          "contentFormat": "talking head",
+          "creatorNiche": "finance",
+          "keyFacts": [
+            "Rothschilds started making noise in America around 1837 (claimed, unverified)",
+            "J.P. Morgan and Rothschilds bailed out America in 1895-1896 (claimed, unverified)",
+            "1910 Jekyll Island meeting led to the 1913 formation of the Federal Reserve (claimed, unverified)",
+            "Rothschilds and De Beers control the diamond industry (claimed, unverified)"
+          ],
+          "lists": []
+        },
+        "transcript": "When did the Rothschilds come to America? Officially, they really started making noise about 1837. That was our first big crash. What about after that? When they got here, what did they start doing? Businesses, infrastructure, railroads were big for them. And they would eventually start doing business with the mortgage, J.P. Morgan. Okay, so at what point did they grab our country by the ball? That would be about 1895, 1896-ish. That's when J.P. Morgan and the Rothschilds bailed out the entire country of America, because we're running out of gold. And so they said, hey, we have $45 million worth of gold. Want it? I imagine there was a little bit of, you know, quick core pro there. Dag on. And then there's 1910, the Jekyll Island meeting after the 1907 bank panic that led to the 1913 formation of the Federal Reserve. And that was all because of an island that they met at that was owned by J.P. Morgan and the boat that sank that was owned by J.P. Morgan that kept the Federal Reserve's naysayers from getting the meetings. And now we have a central bank that's controlled by Rothschild Rockefeller money. Jeez. and then when you that's not to mention the revolutionary war the war of 1812 they pressured america heavy to finance it even the civil war they were on both sides in the napoleonic war and guess what the first thing our central bank funded after it was founded in 1913 1913 that that would be did they fund oh God Six months later World War I Well, that's all bad, but at least it stopped. Shortly after that, Britain would write them a letter saying, hey, that land in the Middle East that you want, we're going to give it to you, Mr. Rothschild. Israel, it's all yours. Oh. The reason you can't afford an engagement ring or a wedding band, it's because of the Rothschilds and the De Beers Diamond Company. In the mid-eddies, they created an M&A company. And M&A companies are merger and acquisition companies. Think private equity, but before private equity. And guess what they did with it? Um, we might need to slow down, but what did they do with it? They were using it to get involved in Wall Street. They wanted to infiltrate the New York Wall Street monster that had been forming in America. You want to know what they did to do that? What did they do? They did it by sending somebody to New York City to oversee the purchase of Macmillan Inc. Macmillan Inc. was a media company that would be McGraw-Hill, which is responsible for a lot of the elementary school books that you and I were raised on. Do you want to know who they sent to New York City in 1988 to do this? Robert Maxwell. He was in partnership with Robert Maxwell. And when Robert Maxwell would go on to die on his yacht because he owed the Mossad money Guess who he also owed about 50 million pounds to The Rothschild family through the Bank of England. Wait, Robert Maxwell's, that's Ghislaine Maxwell's father? Is connected to the Rothschild? That's right. Robert Maxwell, along with Roy Cohn, had bee"
+      }
+    },
+    {
+      "id": "item-1774728447074",
+      "libraryId": "lib-inspiration",
+      "sourceUrl": "https://www.instagram.com/p/DWMc9j5AUBq/",
+      "canonicalUrl": "https://www.instagram.com/p/DWMc9j5AUBq/",
+      "sourcePlatform": "instagram",
+      "contentType": "post",
+      "title": "Revealing AI Prompts on Instagram",
+      "captionText": "6,988 likes, 3,736 comments - reinesana.ai on March 22, 2026: &quot;comment AI if you want the whole prompt &#x1f4bb;\n\n#ai #vibecoding #website #cs #coding&quot;. ",
+      "creatorName": "Instagram",
+      "creatorHandle": "",
+      "thumbnailUrl": "https://scontent.cdninstagram.com/v/t51.71878-15/655242795_1857054898341181_9163300760067588039_n.jpg?stp=cmp1_dst-jpg_e35_s640x640_tt6&_nc_cat=102&ccb=7-5&_nc_sid=18de74&efg=eyJlZmdfdGFnIjoiQ0xJUFMuYmVzdF9pbWFnZV91cmxnZW4uQzMifQ%3D%3D&_nc_ohc=JY634pWDi28Q7kNvwG-XLD8&_nc_oc=Ado1iwqKRzxs5WO7mavkZfe8SwOKRHBwikTK6fgl_NKSOcwFUcVMaCRZbLCQ7qmVd1DgfoG4xMSPKpkVWTxIyQ1G&_nc_zt=23&_nc_ht=scontent.cdninstagram.com&_nc_gid=ihcnWsA0GgPiuebPvYKC5A&_nc_ss=7a30f&oh=00_AfzDgpjJdBqDfDRKo44UmasuwCf3d-71Y5eJisSppQU-zw&oe=69CE1CBF",
+      "primaryCategory": "tech",
+      "summary": "The core strategy involves using AI prompts to potentially enhance Instagram experiences, although the exact method is not fully disclosed in the given content. This matters for those interested in leveraging AI for social media. The creator hints at providing more information upon request.",
+      "classificationConfidence": 0.9,
+      "tags": [
+        "ai",
+        "instagram",
+        "vibecoding",
+        "website",
+        "cs",
+        "coding"
+      ],
+      "processingStatus": "ready",
+      "createdAt": "2026-03-28T20:07:27.074Z",
+      "updatedAt": "2026-03-29T03:54:15.725Z",
+      "metadataJson": {
+        "extractionMethod": "open-graph",
+        "extractionError": null,
+        "ai": {
+          "hookStyle": "none",
+          "ctaType": "comment",
+          "contentFormat": "talking head",
+          "creatorNiche": "ai and coding",
+          "keyFacts": [
+            "The post has 6,988 likes (verified)",
+            "The post has 3,736 comments (verified)",
+            "The creator is reinesana.ai (verified)",
+            "The post was made on March 22, 2026 (verified)",
+            "The creator mentions commenting 'AI' for the whole prompt (claimed)"
+          ],
+          "verifiedFacts": [
+            {
+              "claim": "The post has 6,988 likes",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            },
+            {
+              "claim": "The post has 3,736 comments",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            },
+            {
+              "claim": "The creator is reinesana.ai",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            },
+            {
+              "claim": "The post was made on March 22, 2026",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            },
+            {
+              "claim": "The creator mentions commenting 'AI' for the whole prompt",
+              "status": "unverifiable",
+              "note": "No source confirms",
+              "source": null
+            }
+          ],
+          "credibility": {
+            "score": 2,
+            "verdict": "funnel",
+            "monetization": "course",
+            "redFlags": [
+              "lack of transparency about the creator's intentions",
+              "unverified claims about the effectiveness of the AI prompt",
+              "potential affiliation with scams like TryIGApp or Instiq"
+            ],
+            "greenFlags": [
+              "verified engagement metrics on the post"
+            ],
+            "replicability": "unrealistic",
+            "replicabilityNote": "It would take a large existing audience and significant influence on Instagram to replicate the engagement metrics shown in the post",
+            "hiddenRequirements": [
+              "large existing audience",
+              "influence on Instagram",
+              "potential paid advertising or promotion"
+            ],
+            "tldr": "This video appears to be a marketing funnel for an Instagram-related course or tool, with unrealistic promises and unverified claims."
+          },
+          "lists": []
+        },
+        "transcript": "Thank you."
+      }
+    }
+  ]
+}
